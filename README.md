@@ -1,6 +1,3 @@
-# Retail_Sales_Profitability_Analytics
-Interactive Power BI dashboard for retail sales, profitability, customer behavior and regional performance analysis.
-
 # Retail Sales & Profitability Analytics | Power BI
 
 ## Project Overview
